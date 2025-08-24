@@ -1,0 +1,29 @@
+Week 1 Project: Temperature Converter & Average Temperature Calculator
+
+This allows the user to:
+
+Convert a temperature from Celsius to Fahrenheit.
+
+Calculate the average temperature from a list.
+
+# Week 1: Basic Python script - Temperature Converter + Average Temperature Calculation
+week1_script = '''
+# Temperature Converter and Average Temperature Calculator
+
+def celsius_to_fahrenheit(celsius):
+    return (celsius * 9/5) + 32
+
+# User input
+celsius_temp = float(input("Enter temperature in Celsius: "))
+fahrenheit_temp = celsius_to_fahrenheit(celsius_temp)
+print(f"Temperature in Fahrenheit: {fahrenheit_temp}")
+
+# Calculate average temperature from a list example
+
+# List of temperatures in Celsius
+temperatures = [26.3, 28.1, 22.8, 25.0, 27.4]
+
+# Calculate average
+average_temp = sum(temperatures) / len(temperatures)
+print(f"Average Temperature: {average_temp}")
+'''
